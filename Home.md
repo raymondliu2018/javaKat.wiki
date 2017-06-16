@@ -1,0 +1,1 @@
+Welcome to javaKat! Here you'll find more information about the parts of javaKat available to all game-devs.
