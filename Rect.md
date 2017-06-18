@@ -62,14 +62,14 @@
 
 ***
 `public void setXAcceleration( double input )`
-- Sets the Entity's x acceleration to __input__
+- Sets the Entity's __x-acceleration__ to __input__
 - Entity's __x-velocity__ will increase/decrease by __input__ every game tick
 - Entity will not change once __x-velocity__ has reached __max-x-speed__
 - Equivalent of __offsetXVelocityBy( input )__ every tick
 
 ***
 `public void setYAcceleration( double input )`
-- Sets the Entity's y acceleration to __input__
+- Sets the Entity's __y-acceleration__ to __input__
 - Entity's __y-velocity__ will increase/decrease by __input__ every game tick
 - Entity will not change once __y-velocity__ has reached __max-y-speed__
 - Equivalent of __offsetYVelocityBy( input )__ every tick
@@ -79,4 +79,12 @@
 - Performs __setXAcceleration( inputx )__
 - Performs __setYAcceleration( inputy )__
 
+***
+`public void setFriction( double input )`
+- Sets the Entity's __friction__ to __input__
+- The Entity will continuously slow down by __friction__ in both directions until it reaches 0
+- Equivalent of __offsetVelocityBy( input, input )__ every tick
+- Entity will require constant __acceleration__ equal to __friction__ to maintain speed
+- Entity will require constant __acceleration__ greater than __friction__ to gain speed
+- Entity will not move if __acceleration__ is less than __friction__
 
