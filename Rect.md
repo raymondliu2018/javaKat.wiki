@@ -1,14 +1,14 @@
 ***
 `public void setCornerX( double input )`
-- Sets the x position of the top left corner of the Entity
-- An input of 0 would align the Entity's left side with the Frame's left side
-- An input of GameMaster.getWidth() - getRect().getWidth() would align the Entity's right side with the Frame's right side
+- Sets the __x-position__ of the top left corner of the Entity
+- An input of __0__ would align the Entity's left side with the Frame's left side
+- An input of __GameMaster.getWidth() - getRect().getWidth()__ would align the Entity's right side with the Frame's right side
 
 ***
 `public void setCornerY( double input )`
-- Sets the y position of the top left corner of the Entity
-- An input of 0 would align the Entity's top side with the Frame's top side
-- An input of GameMaster.getHeight() - getRect().getHeight() would align the Entity's bottom side with the Frame's bottom side
+- Sets the __y-position__ of the top left corner of the Entity
+- An input of __0__ would align the Entity's top side with the Frame's top side
+- An input of __GameMaster.getHeight() - getRect().getHeight()__ would align the Entity's bottom side with the Frame's bottom side
 
 ***
 `public void setCornerPosition( double inputx, double inputy )`
