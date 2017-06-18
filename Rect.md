@@ -11,7 +11,7 @@
 - An input of GameMaster.getHeight() - getRect().getHeight() would align the Entity's bottom side with the Frame's bottom side
 
 ***
-`public void setCornerPosition( double inputx, double inputy )
+`public void setCornerPosition( double inputx, double inputy )`
 - Performs __setCornerX( inputx )__
 - Performs __setCornerY( inputy )__
 
