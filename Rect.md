@@ -94,6 +94,19 @@
 - Performs __setYAcceleration( inputy )__
 
 ***
+`public void offsetXAccelerationBy( double input )`
+- Increases/decreases the Entity's __x-acceleration__ by __input__
+
+***
+`public void offsetYAccelrationBy( double input )`
+- Increases/decreases the Entity's __y-acceleration__ by __input__
+
+***
+`public void offsetAccelerationBy( double inputx, double inputy )`
+- Performs __offsetXAccelerationBy( inputx )__
+- Performs __offsetYAccelerationBy( inputy )__
+
+***
 `public void setFriction( double input )`
 - Sets the Entity's __friction__ to __input__
 - The Entity will continuously slow down by __friction__ in both directions until it reaches 0
