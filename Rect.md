@@ -22,8 +22,8 @@
 - Sets the __x-position__ of the center-point of the Entity
 
 ***
-`public void setCenterXPosition( double input )`
-- Sets the __x-position__ of the center-point of the Entity
+`public void setCenterYPosition( double input )`
+- Sets the __y-position__ of the center-point of the Entity
 
 ***
 `public void setCenterPosition( double inputx, double inputy)`
