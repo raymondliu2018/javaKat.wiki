@@ -24,7 +24,7 @@
 - Moves the Entity __input__ units up/down
 
 ***
-`public void offsetPositionBy( double inputx, double inputy )
+`public void offsetPositionBy( double inputx, double inputy )`
 - Performs __offsetXPositionBy( inputx )__
 - Performs __offsetYPositionBy( inputy )__
 
