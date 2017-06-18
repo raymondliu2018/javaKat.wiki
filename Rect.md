@@ -116,3 +116,4 @@
 `public void setSize( double inputx, double inputy )`
 - Performs __setWidth( inputx )__
 - Performs __setHeight( inputy )__
+- Entity's center-point remains unchanged (Entity resizes with center staying in place)
