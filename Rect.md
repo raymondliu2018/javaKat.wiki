@@ -3,18 +3,32 @@
 - Sets the __x-position__ of the top left corner of the Entity
 - An input of __0__ would align the Entity's left side with the Frame's left side
 - An input of __GameMaster.getWidth() - getRect().getWidth()__ would align the Entity's right side with the Frame's right side
+- Equivalent to __setCenterX( input + getWidth() )__
 
 ***
 `public void setCornerY( double input )`
 - Sets the __y-position__ of the top left corner of the Entity
 - An input of __0__ would align the Entity's top side with the Frame's top side
 - An input of __GameMaster.getHeight() - getRect().getHeight()__ would align the Entity's bottom side with the Frame's bottom side
+- Equivalent to __setCenterY( input + getHeight() )__
 
 ***
 `public void setCornerPosition( double inputx, double inputy )`
 - Performs __setCornerX( inputx )__
 - Performs __setCornerY( inputy )__
 
+***
+`public void setCenterXPosition( double input )`
+- Sets the __x-position__ of the center-point of the Entity
+
+***
+`public void setCenterXPosition( double input )`
+- Sets the __x-position__ of the center-point of the Entity
+
+***
+`public void setCenterPosition( double inputx, double inputy)`
+- Performs __setCenterXPosition( inputx )__
+- Performs __setCenterYPosition( inputy )__
 ***
 `public void offsetXPositionBy( double input )`
 - Moves the Entity __input__ units in the x direction
@@ -88,3 +102,17 @@
 - Entity will require constant __acceleration__ greater than __friction__ to gain speed
 - Entity will not move if __acceleration__ is less than __friction__
 
+***
+`public void setWidth( double input )`
+- Sets the Entity's __width__ to __input__
+- Entity's center-point remains unchanged (Entity resizes with center staying in place)
+
+***
+`public void setHeight( double input )`
+- Sets the Entity's __height__ to __input__
+- Entity's center-point remains unchanged (Entity resizes with center staying in place)
+
+***
+`public void setSize( double inputx, double inputy )`
+- Performs __setWidth( inputx )__
+- Performs __setHeight( inputy )__
