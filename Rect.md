@@ -17,11 +17,11 @@
 
 ***
 `public void offsetXPositionBy( double input )`
-- Moves the Entity __input__ units left/right
+- Moves the Entity __input__ units in the x direction
 
 ***
 `public void offsetYPositionBy( double input )`
-- Moves the Entity __input__ units up/down
+- Moves the Entity __input__ units in the y direction
 
 ***
 `public void offsetPositionBy( double inputx, double inputy )`
@@ -30,13 +30,53 @@
 
 ***
 `public void setXVelocity( double input )`
-- Sets the x velocity of this Entity (speed in the left or right direction)
-- Speed will remain constant unless friction is not 0.0; see __setFriction( double input )__
-- Speed will be set at maxXSpeed if maxXSpeed is not Integer.MAX_VALUE AND input is greater than maxXSpeed; see __setMaxXSpeed( double input )__
+- Sets the __x-velocity__ of this Entity
+- Speed will remain constant unless __friction__ is not 0.0; see __setFriction( double input )__
+- Speed will be set at __max-x-speed__ input is greater than __max-x-speed__; see __setMaxXSpeed( double input )__
 
 ***
 `public void setYVelocity( double input )`
-- Sets the y velocity of this Entity (speed in the up or down direction)
-- Speed will remain constant unless friction is not 0.0; see __setFriction( double input )__
-- Speed will be set at maxYSpeed if maxYSpeed is not Integer.MAX_VALUE AND input is greater than maxYSpeed; see __setMaxYSpeed( double input )__
+- Sets the __y-velocity__ of this Entity
+- Speed will remain constant unless __friction__ is not 0.0; see __setFriction( double input )__
+- Speed will be set at __max-y-speed__ input is greater than __max-y-speed__; see __setMaxYSpeed( double input )__
+
+***
+`public void setVelocity( double inputx, double inputy )`
+- Performs __setXVelocity( inputx )__
+- Performs __setYVelocity( inputy )__
+
+***
+`public void offsetXVelocityBy( double input )`
+- Increases or decreases the Entity's __x-velocity__ by __input__
+- Equivalent of __setXVelocity( getXVelocity() + input )__
+
+***
+`public void offsetYVelocityBy( double input )`
+- Increases or decreases the Entity's __y-velocity__ by __input__
+- Equivalent of __setYVelocity( getYVelocity() + input )__
+
+***
+`public void offsetVelocityBy( double inputx, double inputy )`
+- Performs __offsetXVelocityBy( inputx )__
+- Performs __offsetYVelocityBy( inputy )__
+
+***
+`public void setXAcceleration( double input )`
+- Sets the Entity's x acceleration to __input__
+- Entity's __x-velocity__ will increase/decrease by __input__ every game tick
+- Entity will not change once __x-velocity__ has reached __max-x-speed__
+- Equivalent of __offsetXVelocityBy( input )__ every tick
+
+***
+`public void setYAcceleration( double input )`
+- Sets the Entity's y acceleration to __input__
+- Entity's __y-velocity__ will increase/decrease by __input__ every game tick
+- Entity will not change once __y-velocity__ has reached __max-y-speed__
+- Equivalent of __offsetYVelocityBy( input )__ every tick
+
+***
+`public void setAcceleration( double inputx, double inputy )`
+- Performs __setXAcceleration( inputx )__
+- Performs __setYAcceleration( inputy )__
+
 
