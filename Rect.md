@@ -1,6 +1,3 @@
-`public void setCornerPosition( double inputx, double inputy )`
-- Sets the position of the top left corner of the Entity
-
 ***
 `public void setCornerX( double input )`
 - Sets the x position of the top left corner of the Entity
@@ -14,5 +11,18 @@
 - An input of GameMaster.getHeight() - getRect().getHeight() would align the Entity's bottom side with the Frame's bottom side
 
 ***
+`public void setCornerPosition( double inputx, double inputy )
+- Performs __setCornerX( inputx )__
+- Performs __setCornerY( inputy )__
+
+***
 `public void offsetXPositionBy( double input )`
+- Moves the Entity __input__ units left/right
+
+***
+`public void offsetYPositionBy( double input )`
+- Moves the Entity __input__ units up/down
+
+***
+`public void setXVelc( double input )`
 - Moves the Entity __input__ units up/down
