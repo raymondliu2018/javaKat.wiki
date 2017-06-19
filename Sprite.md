@@ -1,3 +1,10 @@
+`public void setImage( String input )`
+- Searches the Sprite's collection for an _image_ named _input_
+- Sets that _image_ as the current one
+- If _image_ with name _input_ is not found, Sprite will not display anything
+- See __public void addImage( String image, String name )__ to add to the Sprite's collection
+
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec in eleifend quam, id bibendum ex. Ut pharetra nunc a fringilla viverra. Pellentesque porta elementum lorem, eget sagittis purus porttitor sed. In hac habitasse platea dictumst. Pellentesque consequat lectus sit amet orci ultricies eleifend. Morbi a libero nec leo congue ullamcorper. Duis in gravida dui, eu mollis diam. Sed at mauris non neque iaculis fermentum. Proin pellentesque, purus nec finibus laoreet, odio nibh cursus tortor, a facilisis nulla odio sed ante. Phasellus volutpat enim nibh, ac tempus magna malesuada vel. Praesent risus nulla, rutrum at fermentum in, vehicula in odio.
 
 Donec a ante in lectus lobortis pharetra at vel justo. Phasellus sodales justo feugiat dolor venenatis, vitae semper purus bibendum. Phasellus posuere metus eu consectetur vestibulum. Nullam dignissim consequat hendrerit. Curabitur pretium porta condimentum. Pellentesque posuere a augue non venenatis. Donec in lacus posuere, malesuada lacus id, finibus erat. Cras tincidunt ante sed tortor pulvinar, sit amet ultricies nisl lobortis. Donec porta dui sit amet est ultricies, nec interdum diam luctus.
