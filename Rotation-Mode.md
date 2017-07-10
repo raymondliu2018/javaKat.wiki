@@ -6,6 +6,9 @@ Rotation Modes allow images to be rotated in different ways
 
 `RotationMode.BY_INPUT` Allows the dev to set the image's angle through:
 `rotatePictureOnPage(String pageName, int degrees)`
+
 `rotatePictureOnPage(String pageName, double radians)`
+
 `rotateCurrentPicture(int degrees)`
+
 `rotateCurrentPicture(double radians)`
