@@ -1,0 +1,1 @@
+Rotation Modes allow Entities to be rotated in different ways
